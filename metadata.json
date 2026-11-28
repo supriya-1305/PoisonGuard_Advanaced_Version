@@ -1,0 +1,6 @@
+{
+  "name": "PoisonGuard",
+  "description": "Automated framework for detecting and preventing data poisoning and backdoor attacks across the machine learning lifecycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
